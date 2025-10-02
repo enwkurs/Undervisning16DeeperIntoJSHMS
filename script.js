@@ -51,7 +51,7 @@ function logInFormX(event){
     successfulLoginX.textContent = `You have successfully logged into ${inputEmailX}`;
     failedLoginX.textContent = `Email or password is wrong.`;
 
-    if (inputEmailX == " " && inputPassX == " "){
+    if (inputEmailX !== "" && inputPassX !== ""){
         displayResultX.appendChild(successfulLoginX);
     } else {
         displayResultX.appendChild(failedLoginX);

@@ -69,7 +69,7 @@ You can add multiple names in `for=""` separated by spaces
 # If / And Statements
 
 ```javascript
-if (inputEmailX == " " && inputPassX == " "){
+if (inputEmailX !== "" && inputPassX !== ""){
 displayResultX.appendChild(successfulLoginX);
 } else {
 displayResultX.appendChild(failedLoginX);
@@ -81,4 +81,4 @@ displayResultX.appendChild(failedLoginX);
     successfulLoginX.textContent = `You have successfully logged into ${inputEmailX}`;
     failedLoginX.textContent = `Email or password is wrong.`;
     ```
-- For `inputEmailX == " "` remember that there needs to be a space between `" "`. `""` will not function.
+- For `inputEmailX !== ""` is checking if the input is empty and returning a failure if it is 
