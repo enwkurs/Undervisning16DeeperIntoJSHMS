@@ -69,11 +69,10 @@ You can add multiple names in `for=""` separated by spaces
 # If / And Statements
 
 ```javascript
-    if (inputEmailX == " " && inputPassX == " "){
-    displayResultX.appendChild(successfulLoginX);
-}
-    else {
-    displayResultX.appendChild(failedLoginX);
+if (inputEmailX == " " && inputPassX == " "){
+displayResultX.appendChild(successfulLoginX);
+} else {
+displayResultX.appendChild(failedLoginX);
 }
 ```
 - This tells the script that IF email or password is empty, THEN display the success or failed messages
