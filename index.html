@@ -37,6 +37,55 @@
     <main class="main">
       <!-- Hero / Home -->
       <section id="home" class="hero">
+        <form>
+          <!-- 
+            Login Form:
+            1. Make in HTML
+              - Label and Input for email/username
+              - Label and Input for password
+              - Checkbox for view password
+              - Checkbox for 'remember me'
+              - Send button for 'log in'
+              - Div element that confirms login or fail message
+            2. GET button in JS
+            3. Set up an event listening for button
+            4. GET all elements and values into JS
+              - Make variable to GET email input
+              - Make variable to GET password input
+              - Make variable to GET checkboxes
+            5. Make an element in JS that confirms or denies login
+              - Make a p element that displays the correct text for confirmation or login 
+            6. Process variables we made
+              - GET values for input and checkbox elements
+              - Use the textContent to send values to the site
+           -->
+
+           <label for="inputEmailX">
+            Email
+            <input type="email" name="inputEmailX" id="inputEmailX">
+           </label>
+
+           <label for="inputPassX">
+            Password
+            <input type="email" name="inputPassX" id="inputPassX">
+           </label>
+
+           <label for="inputShowPassX inputRememberX">
+            <input type="checkbox" name="inputShowPassX" id="inputShowPassX">
+            <input type="checkbox" name="inputRememberX" id="inputRememberX">
+           </label>
+
+           <button id="logInButtonX">Log In</button>
+
+           <div id="displayResultX">
+            <!-- Get from JS -->
+           </div>
+
+        </form>
+
+
+
+
       </section>
 
       <!-- Tilegg seksjon-->
